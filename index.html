@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mohini 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  height:100vh;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  font-family:'Poppins',sans-serif;
+  overflow:hidden;
+  color:#fff;
+}
+
+.screen{
+  display:none;
+  height:100vh;
+  width:100%;
+  padding:22px;
+  text-align:center;
+}
+
+.active{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  animation:fade 0.8s ease;
+}
+
+@keyframes fade{
+  from{opacity:0;transform:scale(0.95);}
+  to{opacity:1;transform:scale(1);}
+}
+
+h1,h2{
+  font-family:'Pacifico',cursive;
+  animation:pop 0.8s ease;
+}
+
+@keyframes pop{
+  from{transform:scale(0.8);opacity:0;}
+  to{transform:scale(1);opacity:1;}
+}
+
+button{
+  padding:14px 26px;
+  margin:10px;
+  border:none;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  background:#ff4d6d;
+  color:white;
+  transition:0.3s;
+}
+
+button:hover{transform:scale(1.08);}
+
+.back{
+  position:absolute;
+  top:15px;
+  left:15px;
+  background:#ffffff40;
+}
+
+.gifts button{
+  font-size:42px;
+  background:transparent;
+}
+
+.line{
+  opacity:0;
+  transform:translateY(12px);
+  animation:lineFade 0.8s forwards;
+}
+
+.line:nth-child(1){animation-delay:0.2s;}
+.line:nth-child(2){animation-delay:0.4s;}
+.line:nth-child(3){animation-delay:0.6s;}
+.line:nth-child(4){animation-delay:0.8s;}
+.line:nth-child(5){animation-delay:1s;}
+.line:nth-child(6){animation-delay:1.2s;}
+.line:nth-child(7){animation-delay:1.4s;}
+
+@keyframes lineFade{
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* floating hearts */
+.heart{
+  position:absolute;
+  bottom:-20px;
+  animation:float 6s linear infinite;
+}
+
+@keyframes float{
+  to{transform:translateY(-110vh);opacity:0;}
+}
+
+/* floating name */
+.nameFloat{
+  position:absolute;
+  font-family:'Pacifico',cursive;
+  font-size:20px;
+  opacity:0.5;
+  animation:nameMove 12s linear infinite;
+}
+
+@keyframes nameMove{
+  from{transform:translateY(110vh);}
+  to{transform:translateY(-120vh);}
+}
+
+/* celebration */
+#celebrate{
+  background:linear-gradient(135deg,#ff758c,#ff7eb3);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div class="screen active" id="home">
+  <h1>Hey Mohini 💕</h1>
+  <p class="line">I made something special for you 🧸</p>
+  <button onclick="go('delivery')">Open it 💖</button>
+</div>
+
+<!-- DELIVERY -->
+<div class="screen" id="delivery">
+  <button class="back" onclick="go('home')">← Back</button>
+  <h2>Special delivery for you 🎁</h2>
+  <div class="gifts">
+    <button onclick="go('gift1')">🎁</button>
+    <button onclick="go('gift2')">🎁</button>
+    <button onclick="go('gift3')">🎁</button>
+  </div>
+</div>
+
+<!-- GIFT 1 -->
+<div class="screen" id="gift1">
+  <button class="back" onclick="go('delivery')">← Back</button>
+  <h2>💗🧸</h2>
+  <p>
+    <div class="line"><b>Things i love about you my guglo muglo 💗🧸</b></div><br>
+    <div class="line">• mere bchye di cuteness 🐣💕</div>
+    <div class="line">• meri baby di hotness 🫣💝</div>
+    <div class="line">• tuhada mere lyi tym kd k mere kol miln auna 😌❤️</div>
+    <div class="line">• tuhadia glla sun nia 💗✨</div>
+    <div class="line">• tuhadia akha 🤌🏻🧿</div>
+    <div class="line">• sare de sare e perfect oo putt tuc list bht lmbi ho jnii😂💕</div><br>
+    <div class="line"><b>Loveeeeee youuuu soooo muchh puttu 💕✨🫶🏻</b></div>
+  </p>
+</div>
+
+<!-- GIFT 2 -->
+<div class="screen" id="gift2">
+  <button class="back" onclick="go('delivery')">← Back</button>
+  <h2>🥹💗</h2>
+  <p>
+    <div class="line">Loveee you soo much mere bche you are the most important and special part of my lifee 🥹💕</div><br>
+    <div class="line">Bhtt bhtt sohnee oo tuccc es krke dr v lgda koi tuhanu mere to dur e na krde 🤧</div><br>
+    <div class="line">Prr mnu pta mera putt hmesh mere nll e rhuu te hmesha try te putt bs ehi krda tuhada mood na kdi off hove te tuc mere nll hmesha khush rhvoo 🧿✨</div><br>
+    <div class="line">prr kdi kdi jyda mood off kr dinda ode lyi sorry</div><br>
+    <div class="line">bki putt bs tuhade kolo sari lyff da sathh e mngda hor kuchni jide ch tuc mere nll khush rhvoo and thankuu soo much kake for everything 🧸💗</div>
+  </p>
+</div>
+
+<!-- GIFT 3 -->
+<div class="screen" id="gift3">
+  <button class="back" onclick="go('delivery')">← Back</button>
+  <h2>💍💖</h2>
+  <p class="line">Will you be my Valentine? 💘</p>
+  <button onclick="yes()">YES ❤️</button>
+  <button id="noBtn" onmouseover="moveNo()">NO 😏</button>
+</div>
+
+<!-- CELEBRATION -->
+<div class="screen" id="celebrate">
+  <h1>YAYYYYY 💖</h1>
+  <p class="line">Happy Valentine’s Day Mohini 🧸</p>
+  <p class="line">I’m so lucky to have you 💕✨</p>
+</div>
+
+<script>
+function go(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function moveNo(){
+  const b=document.getElementById('noBtn');
+  b.style.position='absolute';
+  b.style.left=Math.random()*80+'%';
+  b.style.top=Math.random()*80+'%';
+}
+
+function yes(){
+  go('celebrate');
+  for(let i=0;i<25;i++) createHeart();
+}
+
+/* hearts */
+function createHeart(){
+  const h=document.createElement('div');
+  h.className='heart';
+  h.innerText=['💗','💕','💖','❤️','🧸'][Math.floor(Math.random()*5)];
+  h.style.left=Math.random()*100+'%';
+  h.style.fontSize=18+Math.random()*22+'px';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),6000);
+}
+
+setInterval(createHeart,350);
+
+/* floating name */
+setInterval(()=>{
+  const n=document.createElement('div');
+  n.className='nameFloat';
+  n.innerText='Mohini 💗 my guglo muglo baby';
+  n.style.left=Math.random()*80+'%';
+  document.body.appendChild(n);
+  setTimeout(()=>n.remove(),12000);
+},2000);
+</script>
+
+</body>
+</html>
